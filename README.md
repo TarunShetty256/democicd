@@ -29,3 +29,4 @@ I learnt how to connect a backend API to a database and expose it to the fronten
 I got a basic idea of how authentication works with login tokens.
 I understood how to build simple pages in React and call backend APIs.
 I learnt how to design simple database models for users and events.
+# democicd
